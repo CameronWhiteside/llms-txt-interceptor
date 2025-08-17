@@ -9,6 +9,36 @@
 	"compatibility_date": "2025-08-13",
 	"observability": {
 		"enabled": true
+	},
+	"routes": [
+		{
+			"pattern": "*.forgebakery.com/llms.txt",
+			"zone_name": "forgebakery.com"
+		},
+		{
+			"pattern": "forgebakery.com/llms.txt",
+			"zone_name": "forgebakery.com"
+		},
+		{
+			"pattern": "*.crawltest.com/llms.txt",
+			"zone_name": "crawltest.com"
+		},
+		{
+			"pattern": "crawltest.com/llms.txt",
+			"zone_name": "crawltest.com"
+		},
+		{
+			"pattern": "*.crawlstop.com/llms.txt",
+			"zone_name": "crawlstop.com"
+		},
+		{
+			"pattern": "crawlstop.com/llms.txt",
+			"zone_name": "crawlstop.com"
+		}
+	],
+	"vars": {
+		"GENERATOR_URL": "https://llm-txt-generator.moonbunny.workers.dev/api/generate",
+		"AI_MODEL": "@cf/meta/llama-3.2-3b-instruct"
 	}
 	/**
 	 * Smart Placement
